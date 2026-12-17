@@ -1,0 +1,29 @@
+1. Ringkasan kerentanan
+Jelaskan dalam 2–3 kalimat: apa celahnya dan kenapa berbahaya. Tulis dengan kata-katamu sendiri.
+
+2. Langkah eksploitasi
+Langkah bernomor, singkat tapi jelas. Sertakan request/response penting.
+
+…
+…
+…
+# contoh request kunci
+GET /... HTTP/2
+Host: ...
+3. Akar masalah
+Kenapa ini bisa terjadi? Kesalahan desain/kode apa yang menyebabkannya?
+
+4. Perbaikan (Remediation) — bagian terpenting untuk portofolio AppSec
+Tunjukkan perbaikan di level kode. Ini pembeda utamamu sebagai eks-SWE.
+
+// RENTAN
+...
+
+// AMAN
+...
+Kontrol tambahan:
+
+…
+…
+5. Pelajaran
+Satu-dua poin prinsip yang kamu bawa pulang.
